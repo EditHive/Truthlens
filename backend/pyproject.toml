@@ -1,0 +1,17 @@
+[project]
+name = "truthlens-backend"
+version = "2.0.0"
+description = "Advanced AI Fact-Verification System Backend"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "groq",
+    "exa_py",
+    "requests",
+    "pydantic",
+    "python-multipart",
+    "websockets",
+]
+
+[tool.setuptools]
+packages = ["app"]
