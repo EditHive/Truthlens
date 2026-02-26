@@ -1,0 +1,17 @@
+# Python Caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables
+.env
+
+# Logs
+*.log
+live_stream.jsonl
+temp_audio.wav
+live_chunk_*.webm
+
+# OS files
+.DS_Store
+Thumbs.db

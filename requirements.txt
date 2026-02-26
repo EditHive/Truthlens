@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+groq
+exa_py
+requests
+pydantic
+python-multipart
+websockets
